@@ -10,7 +10,7 @@ export default function HomePage() {
       <ImageTextSection
         heading="Improve overall gastrointestinal health for better nutrient absorption"
         body="Through rigorous scientific studies and consultations with veterinarians, we have created a breakthrough formula exclusively tailored to combat the health challenges prevalent in dogs. A staggering 91% of our customers have reported significant improvements in their dogs' health after incorporating our product into their diet."
-        imageSrc="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=900&q=80"
+        imageSrc="/2dogs.png"
         imageAlt="Two dogs eating from bowls"
         imageSide="left"
       />

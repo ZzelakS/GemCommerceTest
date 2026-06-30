@@ -55,7 +55,7 @@ export default function Hero() {
             {/* Left half: raw/real ingredients */}
             <div className="absolute inset-0 w-1/2 overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=600&q=80"
+                src="https://images.unsplash.com/photo-1604497181015-76590d828b75?q=80&w=3542&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                 alt="Real meat and vegetable ingredients"
                 className="w-[200%] h-full object-cover"
               />
@@ -65,7 +65,7 @@ export default function Hero() {
               <img
                 src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=600&q=80"
                 alt="Dry kibble dog food"
-                className="w-[200%] h-full object-cover -translate-x-1/2"
+                className="w-[200%] h-full object-cover "
               />
             </div>
             <div className="absolute inset-y-0 left-1/2 w-[2px] bg-white/70" />
@@ -83,9 +83,13 @@ export default function Hero() {
       <div className="flex flex-col items-center mt-10 gap-3">
         <CtaButton className="sm:px-10">Get your dog&apos;s healthy meal today!</CtaButton>
         <p className="text-xs text-gray-400 flex items-center gap-2">
-          <span>🛡️ 30-day money back guarantee</span>
+          <span> 30-day money back guarantee</span>
           <span className="text-gray-300">|</span>
-          <span>PayPal · Visa · Mastercard · Apple Pay · G Pay</span>
+          <img
+  src="/payment-methods.png"
+  alt="Accepted payment methods: PayPal, Visa, Mastercard, Apple Pay, Google Pay"
+  className="h-14 w-auto"
+/>
         </p>
       </div>
     </section>

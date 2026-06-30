@@ -53,7 +53,7 @@ export default function NutritionSection() {
 
         <div className="rounded-xl overflow-hidden shadow-sm">
           <img
-            src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=900&q=80"
+            src="/happy-dog.png"
             alt="Happy dog next to dog food packaging"
             className="w-full h-full object-cover"
           />
